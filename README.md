@@ -15,7 +15,7 @@ This is an individual student project for the Technical Communication and Locali
 | See what I found in the original pages | [Audit](Audit.md) and the [Issues](https://github.com/appianingmk-hash/HDX-Beginner-Documentation/issues) |
 | Understand my choices | [Content Strategy](Content-Strategy.md) |
 | See everything that I deliver | [Deliverables](Deliverables.md) |
-| Watch the overview | [Video](add-video-link-here) |
+| Watch the overview | [Video](https://youtu.be/ZGd9RiRmYMw?si=bNb7wgiullG0ZrEo) |
 
 ## What is in the project
 
